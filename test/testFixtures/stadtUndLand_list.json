@@ -1,0 +1,70 @@
+{
+  "data": [
+    {
+      "headline": "Geräumige 2-Zimmer-Wohnung mit separater Wohnküche",
+      "address": {
+        "postal_code": "12487",
+        "city": "Berlin",
+        "street": "Vereinsstr.",
+        "house_number": "12A",
+        "precinct": "Johannisthal Nord"
+      },
+      "details": {
+        "immoNumber": "1001/5156/00090",
+        "immoType": "wohnung",
+        "immoSubType": "ETAGE",
+        "livingSpace": "72.68",
+        "rooms": "2.00",
+        "wheelchairFriendly": false,
+        "seniorsFriendly": false,
+        "barrierFree": true
+      },
+      "costs": {
+        "coldRent": "1.216,66",
+        "warmRent": "1.499,66",
+        "additionalCosts": "171",
+        "heatingCosts": "112",
+        "totalRent": "1.499,66",
+        "deposit": "3.649,98",
+        "discount": "0.00"
+      },
+      "image": {
+        "filename": "wohnungshelden/stadt_und_land_b6b07051-735b-45d9-b4f6-940891ae8a4f.jpg",
+        "alt": "Balkon",
+        "format": "image/jpeg"
+      }
+    },
+    {
+      "headline": "Seniorenwohnung mit Duschbad",
+      "address": {
+        "postal_code": "12627",
+        "city": "Berlin",
+        "street": "Jenaer Straße",
+        "house_number": "54",
+        "precinct": "Schleipfuhl"
+      },
+      "details": {
+        "immoNumber": "1050/8129/00035",
+        "immoType": "wohnung",
+        "livingSpace": "36.37",
+        "rooms": "1.00",
+        "wheelchairFriendly": false,
+        "seniorsFriendly": true,
+        "barrierFree": false
+      },
+      "costs": {
+        "coldRent": "340,79",
+        "warmRent": "467,79",
+        "additionalCosts": "79",
+        "heatingCosts": "48",
+        "totalRent": "467,79"
+      },
+      "image": {
+        "filename": "wohnungshelden/stadt_und_land_example.jpg",
+        "alt": "Wohnung",
+        "format": "image/jpeg"
+      }
+    }
+  ],
+  "count": 25
+}

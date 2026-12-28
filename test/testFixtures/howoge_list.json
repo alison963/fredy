@@ -1,0 +1,368 @@
+{
+  "immocount": 83,
+  "teasercount": 73,
+  "immoobjects": [
+    {
+      "uid": 9654,
+      "title": "Celsiusstraße 72, 12207 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/d2ded31c1992823275ad12054aec097a_w480.jpeg",
+      "district": "Lichterfelde",
+      "rent": 1255.85,
+      "area": 81.34,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Zentralheizung",
+        "Aufzug"
+      ],
+      "coordinates": {
+        "lat": "52.411235",
+        "lng": "13.3135609"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1771-31120-16.html",
+      "favorite": false,
+      "notice": "Gemütliche 3-Zimmer Wohnung mit Blick ins Grüne - Auch ohne amtlichen WBS können Sie berechtigt sein"
+    },
+    {
+      "uid": 10044,
+      "title": "Hagenower Ring 79, 13059 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/1cbe5cb1992754905ffc2791e637c453_w480.jpeg",
+      "district": "Neu-Hohenschönhausen",
+      "rent": 686.6,
+      "area": 58.17,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Balkon/Loggia",
+        "Zentralheizung",
+        "KabelTV-Anschluss"
+      ],
+      "coordinates": {
+        "lat": "52.576046",
+        "lng": "13.5073733"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1771-12882-22.html",
+      "favorite": false,
+      "notice": "Handwerkliches Geschick gesucht!"
+    },
+    {
+      "uid": 10309,
+      "title": "Franz-Schmidt-Straße 13, 13125 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/b0662810a694f06650b5f5ba10886f89_w480.jpeg",
+      "district": "Buch",
+      "rent": 935.2,
+      "area": 78,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Balkon/Loggia",
+        "Bad mit Badewanne",
+        "offene Küche",
+        "Fußbodenheizung",
+        "Zentralheizung",
+        "KabelTV-Anschluss",
+        "barrierefrei",
+        "Abstellraum in der Wohnung"
+      ],
+      "coordinates": {
+        "lat": "52.6328667",
+        "lng": "13.4965458"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1770-24035-57.html",
+      "favorite": false,
+      "notice": "Wohnung in Berlin"
+    },
+    {
+      "uid": 10425,
+      "title": "Réaumurstraße 12, 12207 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/3d641f677a2fce69b062536a4019da2b_w480.jpeg",
+      "district": "Lichterfelde",
+      "rent": 838.8,
+      "area": 65.77,
+      "rooms": 2,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Bad mit Fenster",
+        "Zentralheizung",
+        "Aufzug"
+      ],
+      "coordinates": {
+        "lat": "52.4111356",
+        "lng": "13.3161336"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1771-31130-229.html",
+      "favorite": false,
+      "notice": "2-Zimmer Wohnung in Lichterfelde Süd"
+    },
+    {
+      "uid": 10440,
+      "title": "Réaumurstraße 34, 12207 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/affb1e0574b093c539c6f9c212187b9a_w480.png",
+      "district": "Lichterfelde",
+      "rent": 979.96,
+      "area": 80.91,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Bad mit Fenster",
+        "Zentralheizung",
+        "Aufzug"
+      ],
+      "coordinates": {
+        "lat": "52.4114107",
+        "lng": "13.3155065"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1771-31130-442.html",
+      "favorite": false,
+      "notice": "3-Zimmer Wohnung in Lichterfelde Süd"
+    },
+    {
+      "uid": 10473,
+      "title": "Küstriner Straße 62a, 13055 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/932c482c3b6251d713c5fd9744f99080_w480.jpeg",
+      "district": "Alt-Hohenschönhausen",
+      "rent": 941.23,
+      "area": 72.47,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Balkon/Loggia",
+        "Bad mit Fenster",
+        "Zentralheizung",
+        "KabelTV-Anschluss"
+      ],
+      "coordinates": {
+        "lat": "52.541087",
+        "lng": "13.4914622"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1771-10316-13.html",
+      "favorite": false,
+      "notice": "Ihr neues Wohnglück - ideal für Familien"
+    },
+    {
+      "uid": 10506,
+      "title": "Turiner Straße 6, 13347 Berlin",
+      "image": "/_assets/5124746c56c5ac96cc2e629860a05e8f/Images/how_immo_fallback.jpg",
+      "district": "Wedding",
+      "rent": 901.68,
+      "area": 63.82,
+      "rooms": 2,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Zentralheizung"
+      ],
+      "coordinates": {
+        "lat": "52.5490952",
+        "lng": "13.360457"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1770-26818-13.html",
+      "favorite": false,
+      "notice": "Wohnung sucht Pärchen mit WBS kleiner140-220"
+    },
+    {
+      "uid": 10514,
+      "title": "Sewanstraße 273, 10319 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/5b7d69472b62a0ebd0a11eb223608f2a_w480.jpeg",
+      "district": "Friedrichsfelde",
+      "rent": 754.13,
+      "area": 74.85,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Balkon/Loggia",
+        "Bad mit Fenster",
+        "Zentralheizung",
+        "Aufzug"
+      ],
+      "coordinates": {
+        "lat": "52.4956294",
+        "lng": "13.5220908"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1770-20547-207.html",
+      "favorite": false,
+      "notice": "WBS ab 160 erforderlich"
+    },
+    {
+      "uid": 10527,
+      "title": "Moldaustraße 14, 10319 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/098a1b834e87e13f08889d3d732d0081_w480.jpeg",
+      "district": "Friedrichsfelde",
+      "rent": 933.95,
+      "area": 73,
+      "rooms": 4,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Balkon/Loggia",
+        "Bad mit Fenster",
+        "Zentralheizung"
+      ],
+      "coordinates": {
+        "lat": "52.4990508",
+        "lng": "13.5117565"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1950-33542-108.html",
+      "favorite": false,
+      "notice": "WBS ab 160 erforderlich"
+    },
+    {
+      "uid": 10528,
+      "title": "Moldaustraße 26, 10319 Berlin",
+      "image": "/fileadmin/promos/downloadedImages/82f72de1e36c8c225b5e5fd717d42648_w480.jpeg",
+      "district": "Friedrichsfelde",
+      "rent": 816.59,
+      "area": 61.5,
+      "rooms": 3,
+      "wbs": "ja",
+      "features": [
+        "WBS erforderlich",
+        "Balkon/Loggia",
+        "Bad mit Fenster",
+        "Zentralheizung"
+      ],
+      "coordinates": {
+        "lat": "52.4986009",
+        "lng": "13.5129784"
+      },
+      "icon": "icon-Figures-haus_full",
+      "link": "/immobiliensuche/wohnungssuche/detail/1950-33542-158.html",
+      "favorite": false,
+      "notice": "WBS ab 160 erforderlich"
+    }
+  ],
+  "projectteaser": [
+    {
+      "title": "Alle Wohneinheiten in der Genslerstraße 39-47 (Dachaufstockung)",
+      "address": "Genslerstr. 39-47 Heiligenstadter Str. 2-8 Liebenwalder Str. 13-23 13055 Berlin",
+      "indate": "April 2026",
+      "rooms": "1-3",
+      "coordinates": {
+        "lat": "52.535305679245496",
+        "lng": "13.497739113468036"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/dachaufstockung-genslerstrasse.html",
+      "image": "/fileadmin/_processed_/f/b/csm_HOW_Genslerstr_Teaser_0636b07f16.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten in der Sewanstraße 256 A-C",
+      "address": "Sewanstraße 256 A–C, 10319 Berlin Friedrichsfelde-Süd",
+      "indate": "März 2026",
+      "rooms": "1-5",
+      "coordinates": {
+        "lat": "52.493243690756294",
+        "lng": "13.51588781173944"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/sewanstrasse-256-a-c.html",
+      "image": "/fileadmin/_processed_/a/1/csm_HOW-Teaser-Sewanstrasse256_4318ae6425.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten in der Anne-Frank-Straße",
+      "address": "Anne-Frank-Straße 2-26; Mohnweg 3-23, 12524 Berlin, OT Altglienicke",
+      "indate": "Mai 2025",
+      "rooms": "1-5",
+      "coordinates": {
+        "lat": "52.40885822109291",
+        "lng": "13.537122635299378"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/anne-frank-strasse.html",
+      "image": "/fileadmin/_processed_/4/d/csm_HOW_Anne_Frank_Teaser1_14798a4af1.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten im Rosenfelder Ring 86/88",
+      "address": "Rosenfelder Ring 86/88; 10315 Berlin Lichtenberg, OT Friedrichsfelde Ost",
+      "indate": "November 2026",
+      "rooms": "1-5",
+      "coordinates": {
+        "lat": "52.51335847130023",
+        "lng": "13.513228695899457"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/rosenfelder-ring-88.html",
+      "image": "/fileadmin/_processed_/0/f/csm_HOW_Neubau_Rosenfelder_Ring_88_Teaser_afb9dc2e7c.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten im Havelufer Quartier",
+      "address": "Marius-Carpentier-Str. 14 und 16,  Streitstr. 5  13587 Spandau / Hakenfelde",
+      "indate": "Feb 2026",
+      "rooms": "1-4",
+      "coordinates": {
+        "lat": "52.556283053548626",
+        "lng": "13.208095625211033"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/havelufer-quartier.html",
+      "image": "/fileadmin/_processed_/0/9/csm_HOW_Havelufer-Quartier_Teaser_2560e1ab0f.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten in der Mahlower Straße",
+      "address": "Mahlower Straße (neben 46A); 12557 Berlin-Köpenick",
+      "indate": "November 2026",
+      "rooms": "1-4",
+      "coordinates": {
+        "lat": "52.4381",
+        "lng": "13.5652"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/mahlower-strasse.html",
+      "image": "/fileadmin/_processed_/8/d/csm_HOWOGE_teaser_mahlowerstrasse_cb170959fb.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten in der Huronseestraße",
+      "address": "Huronseestraße; Mohnweg 28-34, 10319 Berlin",
+      "indate": "Mai 2025",
+      "rooms": "1-5",
+      "coordinates": {
+        "lat": "52.497855277202675",
+        "lng": "13.497018897526198"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/huronseestrasse-28-34.html",
+      "image": "/fileadmin/_processed_/b/7/csm_HOW_Huronseestra%C3%9Fe_Teaser_c745742b93.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten in der Schkeuditzer Straße 3 A-C",
+      "address": "Schkeuditzer Straße 1-3, 12627",
+      "indate": "",
+      "rooms": "1-5",
+      "coordinates": {
+        "lat": "52.54130064625778",
+        "lng": "13.621127555372597"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/schkeuditzer-strasse.html",
+      "image": "/fileadmin/_processed_/9/8/csm_HOW_Schkeuditzer_Teaser_a6ee6b783d.webp"
+    },
+    {
+      "title": "Alle Wohneinheiten in der Gartenstadt Karlshorst",
+      "address": "Arnbrucker Straße 1-4, 10318 Berlin OT Karlshorst",
+      "indate": "Mai 26",
+      "rooms": "1-4",
+      "coordinates": {
+        "lat": "52.48513409736468",
+        "lng": "13.542476083085317"
+      },
+      "link": "https://www.howoge.de/immobiliensuche/neubauprojekte/gartenstadt-karlshorst.html",
+      "image": "/fileadmin/_processed_/f/8/csm_HOW_Gartenstadt_Teaser_fc727e1e7e.webp"
+    }
+  ],
+  "badges": [
+    {
+      "search_key": "rooms",
+      "title": "ab 2 Zimmer",
+      "inputname": "rooms",
+      "value": "2"
+    }
+  ]
+}

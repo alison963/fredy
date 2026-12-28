@@ -159,8 +159,10 @@ const NO_RANGE_IN_URL = [
     'imaxx',
     'https://www.imaxx.de/immobilien/?post_type=immomakler_object&radius=1&vermarktungsart%5B0%5D=kauf&typ%5B0%5D=wohnung',
   ],
+  ['howoge', 'https://www.howoge.de/?rooms=2&wbs=yes'],
   ['inberlinwohnen', 'https://inberlinwohnen.de/wohnungsfinder/'],
   ['regionalimmobilien24', 'https://www.regionalimmobilien24.de/rostock/rostock/kaufen/haus/-/-/-/?rd=5'],
+  ['stadtUndLand', 'https://www.stadtundland.de/wohnungssuche?district=all&maxRooms=2'],
   ['wgGesucht', 'https://www.wg-gesucht.de/wg-zimmer-in-Duesseldorf.30.0.1.0.html'],
   ['willhaben', 'https://www.willhaben.at/iad/immobilien/mietwohnungen/wien'],
 ];
