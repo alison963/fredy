@@ -34,3 +34,19 @@ it('posts the selected filters, ignores project teasers and stops on a repeated 
     vi.unstubAllGlobals();
   }
 });
+
+it('passes every selected district from the pasted HOWOGE search URL', async () => {
+  const fetch = vi.fn(async () => Response.json({ immoobjects: [] }));
+  vi.stubGlobal('fetch', fetch);
+  try {
+    await config.getListings(
+      'https://www.howoge.de/immobiliensuche/wohnungssuche.html?tx_howrealestate_json_list%5Bkiez%5D%5B%5D=Brandenburg&tx_howrealestate_json_list%5Brooms%5D=2&tx_howrealestate_json_list%5Bwbs%5D=no',
+    );
+    const body = new URLSearchParams(fetch.mock.calls[0][1].body);
+    expect(body.getAll('tx_howrealestate_json_list[kiez][]')).toEqual(['Brandenburg']);
+    expect(body.get('tx_howrealestate_json_list[rooms]')).toBe('2');
+    expect(body.get('tx_howrealestate_json_list[wbs]')).toBe('no');
+  } finally {
+    vi.unstubAllGlobals();
+  }
+});

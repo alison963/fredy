@@ -23,6 +23,7 @@ describe('#stadtUndLand provider', () => {
       provider.buildSearchPayload('https://www.stadtundland.de/wohnungssuche?district=berlin&maxRooms=3&offset=99'),
     ).toEqual({
       district: 'berlin',
+      minRooms: 0,
       maxRooms: 3,
       offset: 0,
       cat: 'wohnung',
@@ -32,11 +33,15 @@ describe('#stadtUndLand provider', () => {
   it('uses all and apartment defaults and converts maxRooms to a number', () => {
     expect(provider.buildSearchPayload('https://www.stadtundland.de/wohnungssuche')).toEqual({
       district: 'all',
+      minRooms: 0,
       maxRooms: 0,
       offset: 0,
       cat: 'wohnung',
     });
     expect(provider.buildSearchPayload('https://www.stadtundland.de/wohnungssuche?maxRooms=2.5').maxRooms).toBe(2.5);
+    expect(
+      provider.buildSearchPayload('https://www.stadtundland.de/wohnungssuche?district=all&minRooms=5&maxRooms=5'),
+    ).toMatchObject({ minRooms: 5, maxRooms: 5 });
   });
 
   it('paginates in ten-row offsets and stops at the total count', async () => {
